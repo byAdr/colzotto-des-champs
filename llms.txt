@@ -1,0 +1,14 @@
+# Colzotto des champs
+
+> Site pédagogique fictif présentant une recette imaginée à base de blé tendre, d’huile de colza, de betterave et de petits pois. Maison Sillon est un restaurant fictif : aucune adresse, réservation, commande ou vente n’existe.
+
+## Pages principales
+- [Accueil](https://colzotto.online/): présentation du projet et du plat fictif.
+- [Le plat](https://colzotto.online/le-plat.html): composition imaginée et origine du nom « colzotto ».
+- [La recette](https://colzotto.online/recette.html): ingrédients et étapes pour quatre personnes.
+- [Menu de saison](https://colzotto.online/la-carte.html): menu fictif autour des cultures de la Beauce.
+- [Questions fréquentes](https://colzotto.online/questions-frequentes.html): précisions sur le projet et son caractère fictif.
+- [Mentions légales](https://colzotto.online/mentions-legales.html): cadre pédagogique, contenus et usage de l’IA.
+
+## Sitemap
+- [Sitemap XML](https://colzotto.online/sitemap.xml)
